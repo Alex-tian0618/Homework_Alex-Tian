@@ -1,0 +1,77 @@
+// Classwork 20261217 - Question 1 (20 marks)
+// AS (A-Level pseudocode, 9618). Arrays are 1-based.
+// Complete the function and the three procedures. Do NOT change the data.
+// Save this file as Q1_YourName.txt.
+//
+// Data: 7 books are in the catalogue (Count = 7); slots 8 and 9 are empty.
+
+DECLARE Titles : ARRAY[1:9] OF STRING
+DECLARE Copies : ARRAY[1:9] OF INTEGER
+DECLARE Count : INTEGER
+
+Titles[1] <- "Dune"
+Titles[2] <- "Emma"
+Titles[3] <- "Hamlet"
+Titles[4] <- "Iliad"
+Titles[5] <- "Jaws"
+Titles[6] <- "Kim"
+Titles[7] <- "Ulysses"
+Titles[8] <- ""
+Titles[9] <- ""
+
+Copies[1] <- 3
+Copies[2] <- 2
+Copies[3] <- 0
+Copies[4] <- 4
+Copies[5] <- 1
+Copies[6] <- 2
+Copies[7] <- 5
+Copies[8] <- 0
+Copies[9] <- 0
+
+Count <- 7
+
+
+// ---------------------------------------------------------------
+// (a) 4 marks - linear search over the books in the catalogue.
+// Return the index of BTitle, or 0 if it is not present.
+// ---------------------------------------------------------------
+FUNCTION FindTitle(BTitle : STRING) RETURNS INTEGER
+    // TODO
+    RETURN 0
+ENDFUNCTION
+
+
+// ---------------------------------------------------------------
+// (b) 6 marks - insert BTitle at Position (1 <= Position <= Count + 1),
+// with 0 copies. Shift the later books one place to the right.
+// Do nothing if the array is full.
+// ---------------------------------------------------------------
+PROCEDURE InsertTitle(Position : INTEGER, BTitle : STRING)
+    // TODO
+ENDPROCEDURE
+
+
+// ---------------------------------------------------------------
+// (c) 6 marks - remove the book at Position, shift the later books
+// one place to the left, clear the last used slot and update Count.
+// ---------------------------------------------------------------
+PROCEDURE RemoveTitle(Position : INTEGER)
+    // TODO
+ENDPROCEDURE
+
+
+// ---------------------------------------------------------------
+// (d) 4 marks - find BTitle and remove it. If it is not present,
+// nothing is removed. Use FindTitle and RemoveTitle.
+// ---------------------------------------------------------------
+PROCEDURE RemoveByTitle(BTitle : STRING)
+    // TODO
+ENDPROCEDURE
+
+
+// ---------------------------------------------------------------
+// Trace check (write your answers as comments):
+// After InsertTitle(3, "Moby"): Titles[3] = ______, Count = ______
+// After RemoveTitle(1):         Titles[1] = ______, Count = ______
+// ---------------------------------------------------------------

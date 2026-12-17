@@ -1,0 +1,54 @@
+// Classwork 20261217 - Question 2 (20 marks)
+// AS (A-Level pseudocode, 9618). Arrays are 1-based.
+// Complete the two functions. Do NOT change the data.
+// Save this file as Q2_YourName.txt.
+
+DECLARE Points : ARRAY[1:8] OF INTEGER
+
+Points[1] <- 48
+Points[2] <- 35
+Points[3] <- 62
+Points[4] <- 27
+Points[5] <- 51
+Points[6] <- 44
+Points[7] <- 39
+Points[8] <- 57
+
+
+// ---------------------------------------------------------------
+// (b) 6 marks - ascending bubble sort with early stop.
+// A is passed by reference. Return the number of passes actually made
+// (a pass that makes no swap still counts).
+// ---------------------------------------------------------------
+FUNCTION BubbleSort(BYREF A : ARRAY[1:8] OF INTEGER) RETURNS INTEGER
+    // TODO
+    RETURN 0
+ENDFUNCTION
+
+
+// ---------------------------------------------------------------
+// (c) 6 marks - linear search. Return the index of Key, or 0 if not found.
+// ---------------------------------------------------------------
+FUNCTION LinearSearch(A : ARRAY[1:8] OF INTEGER, Key : INTEGER) RETURNS INTEGER
+    // TODO
+    RETURN 0
+ENDFUNCTION
+
+
+// ---------------------------------------------------------------
+// Written answers - complete the comments below.
+//
+// (a) 4 marks - the array after pass 1 and after pass 2.
+//     Pass 1: __________________________________________________
+//     Pass 2: __________________________________________________
+//
+// (c) 6 marks - number of comparisons.
+//     Number of passes made by BubbleSort on Points: ______
+//     Comparisons when Key = 48: ______   when Key = 99: ______
+//
+// (d) 4 marks - AS only
+//     Why can the inner loop stop one position earlier on each pass?
+//     __________________________________________________________
+//     __________________________________________________________
+//     Total comparisons for an array of n items: ________________
+// ---------------------------------------------------------------
